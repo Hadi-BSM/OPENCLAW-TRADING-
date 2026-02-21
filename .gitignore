@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+state.json
+scanner_state.json
+trades_log.json
+.env
+.DS_Store
